@@ -1,0 +1,7 @@
+# certificado local gerado no boot (nunca versionar chave privada)
+certs/
+
+node_modules/
+npm-debug.log*
+*.log
+.DS_Store

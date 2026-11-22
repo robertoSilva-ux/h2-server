@@ -1,0 +1,25 @@
+{
+  "name": "h2-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Demo didático de HTTP/2 (RFC 9113): multiplexação de streams sobre uma única conexão TLS/TCP",
+  "engines": {
+    "node": ">=20.11"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "count": "node server-count.mjs",
+    "h2c": "node h2c.mjs",
+    "bench:parallel": "node bench/parallel.mjs",
+    "bench:sequential": "node bench/sequential.mjs"
+  },
+  "keywords": [
+    "http2",
+    "h2",
+    "multiplexing",
+    "alpn",
+    "node"
+  ],
+  "license": "MIT"
+}
