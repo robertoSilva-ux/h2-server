@@ -4,8 +4,9 @@ Servidor HTTPS mínimo, sem dependências, que entrega uma página com HTML + CS
 por **streams concorrentes dentro de uma única conexão TCP/TLS** — e permite provar isso com `curl`,
 com o DevTools ou contando sessões do lado do servidor.
 
-Trabalho prático da disciplina de Redes de Computadores (IFRS) — implementação do servidor descrito em
-[`HTTP 2.docx`](../HTTP%202.docx), com ajustes explicados em [Notas](#notas-de-protocolo).
+Trabalho prático da disciplina de Redes de Computadores (IFRS) — implementação do servidor descrito no
+documento *HTTP 2* da disciplina (mantido fora deste repositório), com os ajustes explicados em
+[Notas](#notas-de-protocolo).
 
 ## Requisitos
 
